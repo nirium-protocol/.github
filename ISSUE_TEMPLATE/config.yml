@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: mailto:niriumprotocol@gmail.com
+    about: Report a vulnerability privately by email, or through a private advisory in the affected repository. Do not open a public issue for this.
