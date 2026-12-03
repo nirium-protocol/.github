@@ -1,16 +1,18 @@
 ## Nirium
 
-Payment, audit and execution rails on Stellar for apps, backends and AI agents. Non-custodial: you sign every payment and every vault deposit or withdrawal.
+Money moves because of a document that can change. Nirium records the version it moved on, signed by whoever declares it, so anyone can check which one it was. Live on Stellar mainnet, with first versions on Solana, Avalanche, Base and Arbitrum. Non-custodial: you sign every payment.
 
 - **Audit Trail:** signed receipts for what the ledger can't show: what a payment was for, payments a policy refused, off-chain records, and who stands behind them. Check any receipt at [nirium.xyz/verify](https://nirium.xyz/verify), no account needed.
-- **x402 payments:** pay for APIs and charge for your own, on Stellar.
-- **Treasury and Payouts:** a non-custodial treasury node and batch payouts; on mainnet both are invite-only.
+- **x402 payments:** pay for APIs and charge for your own, with an optional policy that can refuse a payment before it is signed.
+- **Reporting:** summaries and exports of the receipts you anchored.
 
 | Repository | What it holds |
 |---|---|
-| [nirium](https://github.com/nirium-protocol/nirium) | TypeScript and Python SDKs, CLI, MCP server, examples and docs |
+| [nirium](https://github.com/nirium-protocol/nirium) | TypeScript and Python packages, CLI, MCP server, examples and docs (Stellar) |
+| [nirium-solana](https://github.com/nirium-protocol/nirium-solana) | x402, the pre-sign policy and payment-bound receipts on Solana |
+| [nirium-avalanche](https://github.com/nirium-protocol/nirium-avalanche) | The same on Avalanche, plus ERC-8004 on Fuji |
 | [nirium-core](https://github.com/nirium-protocol/nirium-core) | Soroban contracts, the nirium.xyz web app and fuzz targets |
 | [nirium-pollar-adapter](https://github.com/nirium-protocol/nirium-pollar-adapter) | Adapter for wallets onboarded through Pollar |
 | [status](https://github.com/nirium-protocol/status) | Uptime of the public endpoints |
 
-Evidence for every claim, with links you can check yourself: [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md). Live counts: [nirium.xyz/stats](https://nirium.xyz/stats).
+Every network: [nirium.xyz/chains](https://nirium.xyz/chains). Evidence for every claim on Stellar, with links you can check yourself: [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md). Live counts: [nirium.xyz/stats](https://nirium.xyz/stats).
