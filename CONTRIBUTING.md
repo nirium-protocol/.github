@@ -2,7 +2,7 @@
 
 Thanks for your interest. Each repository has its own guide with setup and tests; start there:
 
-- [nirium](https://github.com/nirium-protocol/nirium/blob/main/CONTRIBUTING.md): SDKs, CLI, MCP server, examples and docs
+- [nirium](https://github.com/nirium-protocol/nirium/blob/main/CONTRIBUTING.md): TypeScript and Python packages, CLI, MCP server, examples and docs
 - [nirium-core](https://github.com/nirium-protocol/nirium-core/blob/main/CONTRIBUTING.md): contracts and the web app
 - [nirium-pollar-adapter](https://github.com/nirium-protocol/nirium-pollar-adapter/blob/main/CONTRIBUTING.md): the Pollar adapter
 
