@@ -5,7 +5,7 @@
 Please report it privately, never in a public issue:
 
 - **Email:** niriumprotocol@gmail.com
-- **Or** a private security advisory in the affected repository (Security tab, "Report a vulnerability")
+- **Or** a private report on GitHub, in the repositories that have it on: Security tab, "Report a vulnerability"
 
 Include a description, steps to reproduce, the impact you expect, and a fix if you have one.
 
@@ -20,4 +20,6 @@ Include a description, steps to reproduce, the impact you expect, and a fix if y
 
 ## Scope
 
-Each repository's own `SECURITY.md` says what is in scope there; [nirium's](https://github.com/nirium-protocol/nirium/blob/main/SECURITY.md) has the full detail, including audit status. Nirium's contracts have not been audited by a third-party security firm.
+Each repository's own `SECURITY.md` says what is in scope there. [nirium's](https://github.com/nirium-protocol/nirium/blob/main/SECURITY.md) covers the packages, and [nirium-core's](https://github.com/nirium-protocol/nirium-core/blob/main/SECURITY.md) the contracts, the website and the hosted API.
+
+**No outside firm has audited Nirium's code or contracts.** None is scheduled.

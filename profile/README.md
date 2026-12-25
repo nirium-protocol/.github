@@ -16,6 +16,7 @@ Money moves because of a document that can change. Nirium records the version it
 | [nirium-thruput](https://github.com/nirium-protocol/nirium-thruput) | Receipts signed by the paying account's own key on Project Thruput's Futurenet |
 | [nirium-core](https://github.com/nirium-protocol/nirium-core) | Soroban contracts and fuzz targets, with a public copy of the nirium.xyz web app |
 | [nirium-pollar-adapter](https://github.com/nirium-protocol/nirium-pollar-adapter) | Adapter for wallets onboarded through Pollar |
+| [erc-profiles](https://github.com/nirium-protocol/erc-profiles) | Optional profiles for draft ERCs, with test cases anyone can run |
 | [status](https://github.com/nirium-protocol/status) | Uptime of the public endpoints |
 
 Every network: [nirium.xyz/networks](https://nirium.xyz/networks). Evidence for every claim on Stellar, with links you can check yourself: [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md). Live counts: [nirium.xyz/proof](https://nirium.xyz/proof).
