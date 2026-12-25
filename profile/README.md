@@ -2,7 +2,7 @@
 
 Money moves because of a document that can change. Nirium records the version it moved on, signed by whoever declares it, so anyone can check which one it was. Live on Stellar mainnet. The same receipts, with the pre-sign policy and an optional post-quantum signature, also run on Solana, Avalanche, Base and Arbitrum, each tested with the team's own payments. Non-custodial: you sign every payment.
 
-- **Audit Trail:** signed receipts for what the ledger can't show: what a payment was for, payments a policy refused, off-chain records, and who stands behind them. Check any receipt at [nirium.xyz/verify](https://nirium.xyz/verify), no account needed.
+- **Audit Trail:** signed receipts for what the ledger can't show: what a payment was for, payments a policy refused, off-chain records, and which key stands behind them. Check any receipt at [nirium.xyz/verify](https://nirium.xyz/verify), no account needed.
 - **x402 payments:** pay for APIs and charge for your own, with an optional policy that can refuse a payment before it is signed.
 - **Reporting:** summaries and exports of the receipts you anchored.
 
@@ -18,4 +18,4 @@ Money moves because of a document that can change. Nirium records the version it
 | [nirium-pollar-adapter](https://github.com/nirium-protocol/nirium-pollar-adapter) | Adapter for wallets onboarded through Pollar |
 | [status](https://github.com/nirium-protocol/status) | Uptime of the public endpoints |
 
-Every network: [nirium.xyz/chains](https://nirium.xyz/chains). Evidence for every claim on Stellar, with links you can check yourself: [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md). Live counts: [nirium.xyz/stats](https://nirium.xyz/stats).
+Every network: [nirium.xyz/networks](https://nirium.xyz/networks). Evidence for every claim on Stellar, with links you can check yourself: [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md). Live counts: [nirium.xyz/proof](https://nirium.xyz/proof).
